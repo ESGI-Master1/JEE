@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>TP4 &colon; Projet Final et Pr&eacute;paration Soutenances</title>
+            <style>
+/* From extension vscode.github */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+.vscode-dark img[src$=\#gh-light-mode-only],
+.vscode-light img[src$=\#gh-dark-mode-only],
+.vscode-high-contrast:not(.vscode-high-contrast-light) img[src$=\#gh-light-mode-only],
+.vscode-high-contrast-light img[src$=\#gh-dark-mode-only] {
+	display: none;
+}
+
+/* From extension jebbs.markdown-extended */
+@font-face {
+  font-family: "Material Icons";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Material Icons"), local("MaterialIcons-Regular"), url("data:application/x-font-woff;charset=utf-8;base64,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") format("woff");
+}
+
+.admonition {
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, .14), 0 1px 5px 0 rgba(0, 0, 0, .12), 0 3px 1px -2px rgba(0, 0, 0, .2);
+  position: relative;
+  margin: 1.5625em 0;
+  padding: 0 1.2rem;
+  border-left: .4rem solid rgba(68, 138, 255, .8);
+  border-radius: .2rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  overflow: auto;
+}
+
+.admonition>p {
+  margin-top: .8rem;
+}
+
+.admonition>.admonition-title {
+  margin: 0 -1.2rem;
+  padding: .8rem 1.2rem .8rem 3.6rem;
+  border-bottom: 1px solid rgba(68, 138, 255, .2);
+  background-color: rgba(68, 138, 255, .1);
+  font-weight: 700;
+}
+
+.admonition>.admonition-title:before {
+  position: absolute;
+  left: 1.2rem;
+  font-size: 1.5rem;
+  color: rgba(68, 138, 255, .8);
+  content: "\E3C9";
+}
+
+.admonition>.admonition-title:before {
+  font-family: Material Icons;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 400;
+  line-height: 2rem;
+  text-transform: none;
+  white-space: nowrap;
+  speak: none;
+  word-wrap: normal;
+  direction: ltr;
+}
+
+.admonition.summary,
+.admonition.abstract,
+.admonition.tldr {
+  border-left-color: rgba(0, 176, 255, .8);
+}
+
+.admonition.summary>.admonition-title,
+.admonition.abstract>.admonition-title,
+.admonition.tldr>.admonition-title {
+  background-color: rgba(0, 176, 255, .1);
+  border-bottom-color: rgba(0, 176, 255, .2);
+}
+
+.admonition.summary>.admonition-title:before,
+.admonition.abstract>.admonition-title:before,
+.admonition.tldr>.admonition-title:before {
+  color: rgba(0, 176, 255, 1);
+  ;
+  content: "\E8D2";
+}
+
+.admonition.hint,
+.admonition.tip {
+  border-left-color: rgba(0, 191, 165, .8);
+}
+
+.admonition.hint>.admonition-title,
+.admonition.tip>.admonition-title {
+  background-color: rgba(0, 191, 165, .1);
+  border-bottom-color: rgba(0, 191, 165, .2);
+}
+
+.admonition.hint>.admonition-title:before,
+.admonition.tip>.admonition-title:before {
+  color: rgba(0, 191, 165, 1);
+  content: "\E80E";
+}
+
+.admonition.info,
+.admonition.todo {
+  border-left-color: rgba(0, 184, 212, .8);
+}
+
+.admonition.info>.admonition-title,
+.admonition.todo>.admonition-title {
+  background-color: rgba(0, 184, 212, .1);
+  border-bottom-color: rgba(0, 184, 212, .2);
+}
+
+.admonition.info>.admonition-title:before,
+.admonition.todo>.admonition-title:before {
+  color: rgba(0, 184, 212, 1);
+  ;
+  content: "\E88E";
+}
+
+.admonition.success,
+.admonition.check,
+.admonition.done {
+  border-left-color: rgba(0, 200, 83, .8);
+}
+
+.admonition.success>.admonition-title,
+.admonition.check>.admonition-title,
+.admonition.done>.admonition-title {
+  background-color: rgba(0, 200, 83, .1);
+  border-bottom-color: rgba(0, 200, 83, .2);
+}
+
+.admonition.success>.admonition-title:before,
+.admonition.check>.admonition-title:before,
+.admonition.done>.admonition-title:before {
+  color: rgba(0, 200, 83, 1);
+  ;
+  content: "\E876";
+}
+
+.admonition.question,
+.admonition.help,
+.admonition.faq {
+  border-left-color: rgba(100, 221, 23, .8);
+}
+
+.admonition.question>.admonition-title,
+.admonition.help>.admonition-title,
+.admonition.faq>.admonition-title {
+  background-color: rgba(100, 221, 23, .1);
+  border-bottom-color: rgba(100, 221, 23, .2);
+}
+
+.admonition.question>.admonition-title:before,
+.admonition.help>.admonition-title:before,
+.admonition.faq>.admonition-title:before {
+  color: rgba(100, 221, 23, 1);
+  ;
+  content: "\E887";
+}
+
+.admonition.warning,
+.admonition.attention,
+.admonition.caution {
+  border-left-color: rgba(255, 145, 0, .8);
+}
+
+.admonition.warning>.admonition-title,
+.admonition.attention>.admonition-title,
+.admonition.caution>.admonition-title {
+  background-color: rgba(255, 145, 0, .1);
+  border-bottom-color: rgba(255, 145, 0, .2);
+}
+
+.admonition.attention>.admonition-title:before {
+  color: rgba(255, 145, 0, 1);
+  content: "\E417";
+}
+
+.admonition.warning>.admonition-title:before,
+.admonition.caution>.admonition-title:before {
+  color: rgba(255, 145, 0, 1);
+  content: "\E002";
+}
+
+.admonition.failure,
+.admonition.fail,
+.admonition.missing {
+  border-left-color: rgba(255, 82, 82, .8);
+}
+
+.admonition.failure>.admonition-title,
+.admonition.fail>.admonition-title,
+.admonition.missing>.admonition-title {
+  background-color: rgba(255, 82, 82, .1);
+  border-bottom-color: rgba(255, 82, 82, .2);
+}
+
+.admonition.failure>.admonition-title:before,
+.admonition.fail>.admonition-title:before,
+.admonition.missing>.admonition-title:before {
+  color: rgba(255, 82, 82, 1);
+  ;
+  content: "\E14C";
+}
+
+.admonition.danger,
+.admonition.error,
+.admonition.bug {
+  border-left-color: rgba(255, 23, 68, .8);
+}
+
+.admonition.danger>.admonition-title,
+.admonition.error>.admonition-title,
+.admonition.bug>.admonition-title {
+  background-color: rgba(255, 23, 68, .1);
+  border-bottom-color: rgba(255, 23, 68, .2);
+}
+
+.admonition.danger>.admonition-title:before {
+  color: rgba(255, 23, 68, 1);
+  content: "\E3E7";
+}
+
+.admonition.error>.admonition-title:before {
+  color: rgba(255, 23, 68, 1);
+  content: "\E14C";
+}
+
+.admonition.bug>.admonition-title:before {
+  color: rgba(255, 23, 68, 1);
+  content: "\E868";
+}
+
+.admonition.example,
+.admonition.snippet {
+  border-left-color: rgba(0, 184, 212, .8);
+}
+
+.admonition.example>.admonition-title,
+.admonition.snippet>.admonition-title {
+  background-color: rgba(0, 184, 212, .1);
+  border-bottom-color: rgba(0, 184, 212, .2);
+}
+
+.admonition.example>.admonition-title:before,
+.admonition.snippet>.admonition-title:before {
+  color: rgba(0, 184, 212, 1);
+  ;
+  content: "\E242";
+}
+
+.admonition.quote,
+.admonition.cite {
+  border-left-color: rgba(158, 158, 158, .8);
+}
+
+.admonition.quote>.admonition-title,
+.admonition.cite>.admonition-title {
+  background-color: rgba(158, 158, 158, .1);
+  border-bottom-color: rgba(158, 158, 158, .2);
+}
+
+.admonition.quote>.admonition-title:before,
+.admonition.cite>.admonition-title:before {
+  color: rgba(158, 158, 158, 1);
+  ;
+  content: "\E244";
+}
+.vscode-light kbd,
+.vscode-dark kbd,
+.vscode-high-contrast kbd {
+  display: inline-block;
+  padding: 3px 5px;
+  font: 11px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+  line-height: 10px;
+  vertical-align: middle;
+  border: solid 1px #d1d5da;
+  border-bottom-color: #c6cbd1;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 #c6cbd1;
+}
+
+.vscode-light kbd {
+  color: #444d56;
+  background-color: #fafbfc;
+}
+</style>
+            
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/highlight.css">
+<style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        </style>
+        <style>
+.task-list-item {
+    list-style-type: none;
+}
+
+.task-list-item-checkbox {
+    margin-left: -20px;
+    vertical-align: middle;
+    pointer-events: none;
+}
+</style>
+<style>
+:root {
+  --color-note: #0969da;
+  --color-tip: #1a7f37;
+  --color-warning: #9a6700;
+  --color-severe: #bc4c00;
+  --color-caution: #d1242f;
+  --color-important: #8250df;
+}
+
+</style>
+<style>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-note: #2f81f7;
+    --color-tip: #3fb950;
+    --color-warning: #d29922;
+    --color-severe: #db6d28;
+    --color-caution: #f85149;
+    --color-important: #a371f7;
+  }
+}
+
+</style>
+<style>
+.markdown-alert {
+  padding: 0.5rem 1rem;
+  margin-bottom: 16px;
+  color: inherit;
+  border-left: .25em solid #888;
+}
+
+.markdown-alert>:first-child {
+  margin-top: 0
+}
+
+.markdown-alert>:last-child {
+  margin-bottom: 0
+}
+
+.markdown-alert .markdown-alert-title {
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+  line-height: 1
+}
+
+.markdown-alert .markdown-alert-title .octicon {
+  margin-right: 0.5rem;
+  display: inline-block;
+  overflow: visible !important;
+  vertical-align: text-bottom;
+  fill: currentColor;
+}
+
+.markdown-alert.markdown-alert-note {
+  border-left-color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-note .markdown-alert-title {
+  color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-important {
+  border-left-color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-important .markdown-alert-title {
+  color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-warning {
+  border-left-color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-warning .markdown-alert-title {
+  color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-tip {
+  border-left-color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-tip .markdown-alert-title {
+  color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-caution {
+  border-left-color: var(--color-caution);
+}
+
+.markdown-alert.markdown-alert-caution .markdown-alert-title {
+  color: var(--color-caution);
+}
+
+</style>
+        
+        </head>
+        <body class="vscode-body vscode-light">
+            <h1 id="tp4--projet-final-et-préparation-soutenances">TP4 : Projet Final et Préparation Soutenances</h1>
+<p><strong>Format</strong> : Travail individuel
+<strong>Évaluation</strong> : Soutenance de 10 minutes (Vendredi après midi)</p>
+<hr>
+<h2 id="choix-du-framework">Choix du Framework</h2>
+<p>Ce TP finalise le projet que vous avez commencé lors des TP1/TP2/TP3 : soit <strong>Jakarta EE (JAX-RS)</strong>, soit <strong>Spring Boot (Spring MVC)</strong>.</p>
+<p>Les deux frameworks conduisent au même résultat attendu : une API REST complète, validée, avec gestion structurée des erreurs. Les différences techniques sont indiquées au fil du document avec les balises <strong>[Jakarta EE]</strong> et <strong>[Spring Boot]</strong>.</p>
+<hr>
+<h2 id="partie-1--finalisation-du-projet">Partie 1 : Finalisation du Projet</h2>
+<h3 id="11-checklist-technique">1.1 Checklist Technique</h3>
+<p>Vérifiez que votre projet inclut :</p>
+<p><strong>Architecture</strong> (Cours 2) :</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 4 couches séparées (Presentation, Application, Domain, Infrastructure)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Interfaces pour les repositories</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> <strong>[Jakarta EE]</strong> Injection de dépendances avec <code>@Inject</code> (CDI)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> <strong>[Spring Boot]</strong> Injection de dépendances avec <code>@Autowired</code> ou injection par constructeur</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Respect des principes SOLID</li>
+</ul>
+<p><strong>Persistence</strong> (Cours 3) :</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Entités JPA avec annotations correctes</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Relations entre entités (<code>@ManyToOne</code>, <code>@OneToMany</code>)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Requêtes JPQL optimisées avec <code>JOIN FETCH</code></li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> <strong>[Jakarta EE]</strong> Transactions gérées avec <code>@Transactional</code> (Jakarta / <code>javax.transaction</code>)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> <strong>[Spring Boot]</strong> Transactions gérées avec <code>@Transactional</code> (Spring)</li>
+</ul>
+<p><strong>Validation</strong> (Cours 4) :</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Bean Validation sur les entités</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Au moins une contrainte personnalisée (<code>@ValidSKU</code> ou similaire)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> <strong>[Jakarta EE]</strong> Exception Mappers (<code>@Provider</code> + <code>ExceptionMapper</code>)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> <strong>[Spring Boot]</strong> Handler global (<code>@ControllerAdvice</code> + <code>@ExceptionHandler</code>)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Réponses d'erreur structurées en JSON (<code>ErrorResponse</code>)</li>
+</ul>
+<p><strong>Sécurité</strong> (Cours 5) — OPTIONNEL mais valorisé :</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Authentication (Basic, Session, ou JWT)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Authorization avec rôles</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> HTTPS configuré (ou expliqué pourquoi pas fait)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Passwords hashés si applicable</li>
+</ul>
+<p><strong>REST Avancé</strong> (Cours 6) — Au moins 2 sur 4 :</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Pagination sur au moins un endpoint</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Documentation OpenAPI/Swagger : possibilité d'utiliser un plugin pour JakartaEE (ou @RestController pour Spring)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Versioning d'API (v1 dans les URLs ou les headers)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Caching HTTP ou Rate Limiting</li>
+</ul>
+<h3 id="12-tests-à-effectuer">1.2 Tests à Effectuer</h3>
+<p>Testez chaque fonctionnalité avec Thunder Client/Postman :</p>
+<ol>
+<li>
+<p><strong>CRUD complet</strong> :</p>
+<ul>
+<li>Créer une entité (POST)</li>
+<li>Lire toutes les entités (GET)</li>
+<li>Lire une entité par ID (GET /{id})</li>
+<li>Mettre à jour (PUT /{id})</li>
+<li>Supprimer (DELETE /{id})</li>
+</ul>
+</li>
+<li>
+<p><strong>Validation</strong> :</p>
+<ul>
+<li>Envoyer données invalides → 400 avec détails erreurs</li>
+<li>Chercher ID inexistant → 404 avec message clair</li>
+</ul>
+</li>
+<li>
+<p><strong>Relations</strong> :</p>
+<ul>
+<li>Créer Product avec Category</li>
+<li>Vérifier que la relation fonctionne</li>
+<li>Pas de problème N+1 (vérifier logs SQL)</li>
+</ul>
+</li>
+<li>
+<p><strong>Fonctionnalités avancées</strong> :</p>
+<ul>
+<li>Pagination : <code>/products?page=0&amp;size=10</code></li>
+<li>Swagger UI accessible : <code>/swagger-ui.html</code></li>
+</ul>
+</li>
+</ol>
+<h3 id="13-qualité-du-code">1.3 Qualité du Code</h3>
+<p><strong>Nettoyage</strong> :</p>
+<ul>
+<li>Supprimer code commenté inutile</li>
+<li>Supprimer imports non utilisés</li>
+<li>Renommer variables/méthodes mal nommées</li>
+<li>Ajouter commentaires JavaDoc sur méthodes publiques complexes</li>
+</ul>
+<p><strong><a href="http://README.html">README.md</a></strong> :
+Mettre à jour avec :</p>
+<ul>
+<li>Description du projet</li>
+<li><strong>Framework utilisé</strong> (Jakarta EE ou Spring Boot) et justification si vous le souhaitez</li>
+<li>Architecture (schéma si possible)</li>
+<li>Endpoints disponibles</li>
+<li>Comment lancer (commandes Docker)</li>
+<li>Difficultés rencontrées et solutions</li>
+</ul>
+<hr>
+<h2 id="partie-2--préparation-de-la-soutenance">Partie 2 : Préparation de la Soutenance</h2>
+<h3 id="21-format-de-la-soutenance">2.1 Format de la Soutenance</h3>
+<p><strong>Durée</strong> : 15 minutes</p>
+<ul>
+<li>7-10 minutes de présentation</li>
+<li>5 minutes de questions/réponses</li>
+</ul>
+<p><strong>Support</strong> : Présentation de 5-10 slides + démonstration live</p>
+<h3 id="22-structure-de-la-présentation-recommandée">2.2 Structure de la Présentation Recommandée</h3>
+<h4 id="slide-1--page-de-titre-30-sec">Slide 1 : Page de Titre (30 sec)</h4>
+<pre><code>Titre : [Nom de votre API]
+Sous-titre : API REST avec Jakarta EE  OU  API REST avec Spring Boot
+Votre nom
+Date
+</code></pre>
+<h4 id="slide-2--contexte-et-objectif">Slide 2 : Contexte et Objectif</h4>
+<ul>
+<li>Quel problème résout votre API ?</li>
+<li>Fonctionnalités principales</li>
+<li>Technologies utilisées (Jakarta EE <strong>ou</strong> Spring Boot, PostgreSQL, Docker, etc.)</li>
+</ul>
+<h4 id="slide-3--architecture">Slide 3 : Architecture</h4>
+<p><strong>Schéma</strong> montrant :</p>
+<ul>
+<li>Les 4 couches (Presentation, Application, Domain, Infrastructure)</li>
+<li>Les entités principales et leurs relations</li>
+<li>Exemple de flux : Requête HTTP → Controller/Resource → Service → Repository → Database</li>
+</ul>
+<p><strong>Points à mentionner selon votre framework</strong> :</p>
+<ul>
+<li><strong>[Jakarta EE]</strong> : &quot;J'ai utilisé CDI pour l'injection de dépendances, et JAX-RS pour exposer mes endpoints REST&quot;</li>
+<li><strong>[Spring Boot]</strong> : &quot;J'ai utilisé l'injection par constructeur de Spring, et Spring MVC pour exposer mes endpoints REST&quot;</li>
+<li>&quot;J'ai appliqué le pattern Repository avec interfaces pour respecter le Dependency Inversion Principle&quot;</li>
+<li>&quot;Séparation claire des responsabilités entre les couches&quot;</li>
+</ul>
+<h4 id="slide-4--modèle-de-données">Slide 4 : Modèle de Données</h4>
+<p><strong>Diagramme</strong> des entités : mermaid ou plantuml</p>
+<p><strong>Points à mentionner</strong> :</p>
+<ul>
+<li>Relations JPA (<code>@ManyToOne</code>, <code>@OneToMany</code>)</li>
+<li>Stratégie de génération des IDs</li>
+<li>Exemple de validation (ex: <code>@NotBlank</code> sur name, <code>@ValidSKU</code> custom)</li>
+</ul>
+<h4 id="slide-5--fonctionnalités-clés-implémentées">Slide 5 : Fonctionnalités Clés Implémentées</h4>
+<p>Liste à puces adaptée à votre framework :</p>
+<p><strong>[Jakarta EE]</strong> :</p>
+<ul>
+<li>CRUD complet avec JAX-RS Resources + JPA</li>
+<li>Validation Bean Validation + contrainte custom</li>
+<li>Gestion erreurs avec Exception Mappers (<code>@Provider</code>)</li>
+<li>Pagination sur GET /products</li>
+<li>Documentation Swagger</li>
+</ul>
+<p><strong>[Spring Boot]</strong> :</p>
+<ul>
+<li>CRUD complet avec Spring MVC Controllers + JPA</li>
+<li>Validation Bean Validation + contrainte custom</li>
+<li>Gestion erreurs avec <code>@ControllerAdvice</code></li>
+<li>Pagination avec <code>Pageable</code> sur GET /products</li>
+<li>Documentation Swagger / SpringDoc</li>
+</ul>
+<p><strong>Préparer</strong> : Mentionner UNE difficulté rencontrée et comment vous l'avez résolue</p>
+<h4 id="slide-6--démonstration-live">Slide 6 : Démonstration Live</h4>
+<p><strong>Pas de slide, juste démo</strong> :</p>
+<ol>
+<li>
+<p><strong>Montrer Swagger UI</strong> :</p>
+<ul>
+<li>Ouvrir <code>/swagger-ui.html</code> (ou la page de documentation générée)</li>
+<li>Montrer 2-3 endpoints</li>
+</ul>
+</li>
+<li>
+<p><strong>Tester un endpoint</strong> :</p>
+<ul>
+<li>Créer un Product via POST</li>
+<li>Montrer la réponse 201 Created</li>
+<li>Récupérer le Product créé via GET</li>
+<li>Montrer pagination : GET /products?page=0&amp;size=5</li>
+</ul>
+</li>
+<li>
+<p><strong>Montrer gestion erreur</strong> :</p>
+<ul>
+<li>Envoyer données invalides (nom vide)</li>
+<li>Montrer réponse 400 avec détails erreurs JSON</li>
+<li>Chercher ID inexistant</li>
+<li>Montrer réponse 404 avec message clair</li>
+</ul>
+</li>
+</ol>
+<h4 id="slide-7--conclusion-et-perspectives">Slide 7 : Conclusion et Perspectives</h4>
+<ul>
+<li>Résumé : &quot;API REST complète avec architecture professionnelle&quot;</li>
+<li>Ce que vous avez appris de plus important</li>
+<li>Améliorations futures possibles (si le temps)</li>
+</ul>
+<h3 id="23-conseils-pour-la-présentation">2.3 Conseils pour la Présentation</h3>
+<p><strong>Préparation</strong> :</p>
+<ul>
+<li>Répéter à voix haute au moins 2 fois</li>
+<li>Chronométrer (10 min MAX pour laisser temps questions)</li>
+<li>Tester la démo AVANT la soutenance (serveur lancé, données de test)</li>
+</ul>
+<p><strong>Pendant la soutenance</strong> :</p>
+<ul>
+<li>Parler clairement et pas trop vite</li>
+<li>Regarder l'audience (pas seulement l'écran)</li>
+<li>Si démo bloque : avoir un screenshot de secours</li>
+<li>Si question incomprise : demander de reformuler</li>
+</ul>
+<p><strong>Langage</strong> :</p>
+<ul>
+<li>Utiliser le vocabulaire technique vu en cours</li>
+<li>Expliquer vos choix d'architecture</li>
+<li>Être honnête si vous n'avez pas eu le temps de tout faire</li>
+</ul>
+<h2 id="livrables-pour-la-soutenance">Livrables pour la Soutenance</h2>
+<h3 id="à-préparer-pour-vendredi-matin">À Préparer pour Vendredi Matin</h3>
+<ol>
+<li>
+<p><strong>Présentation</strong> (5-10 slides)</p>
+<ul>
+<li>Format : PDF</li>
+<li>Nom fichier : <code>Soutenance_NOM_Prenom.pdf</code></li>
+</ul>
+</li>
+<li>
+<p><strong>Application Fonctionnelle</strong></p>
+<ul>
+<li>Serveur lancé et accessible</li>
+<li>Base de données avec données de test</li>
+<li>Swagger UI accessible</li>
+<li>Thunder Client/Postman prêt pour démo</li>
+</ul>
+</li>
+<li>
+<p><strong><a href="http://README.html">README.md</a> à jour</strong></p>
+<ul>
+<li>Dans le repository</li>
+<li>Framework utilisé clairement mentionné</li>
+<li>Instructions claires pour lancer le projet</li>
+</ul>
+</li>
+</ol>
+<h3 id="rendu-post-soutenance">Rendu Post-Soutenance</h3>
+<p><strong>Archive complète</strong> : <code>Projet_Final_NOM_Prenom.zip</code></p>
+<p>Contenu :</p>
+<pre><code>Projet_Final_NOM_Prenom/
+├── src/
+│   ├── main/java/
+│   └── main/resources/
+├── docker-compose.yml
+├── Dockerfile
+├── pom.xml
+├── README.md
+├── Soutenance_NOM_Prenom.pdf
+└── RAPPORT.md (nouveau - voir ci-dessous)
+</code></pre>
+<p><strong><a href="http://RAPPORT.html">RAPPORT.md</a></strong> :</p>
+<pre><code class="language-markdown"><span class="hljs-section"># Rapport de Projet - [Nom de votre API]</span>
+
+<span class="hljs-section">## 1. Présentation</span>
+
+[Description de votre projet en 2-3 paragraphes]
+
+<span class="hljs-section">## 2. Architecture Technique</span>
+
+<span class="hljs-section">### 2.1 Framework Utilisé</span>
+[Jakarta EE ou Spring Boot — expliquer brièvement le choix]
+
+<span class="hljs-section">### 2.2 Couches de l&#x27;Application</span>
+[Expliquer vos 4 couches]
+
+<span class="hljs-section">### 2.3 Technologies Utilisées</span>
+<span class="hljs-bullet">-</span> [Jakarta EE (WildFly/Quarkus) ou Spring Boot]
+<span class="hljs-bullet">-</span> PostgreSQL
+<span class="hljs-bullet">-</span> Docker
+<span class="hljs-bullet">-</span> [Autres]
+
+<span class="hljs-section">### 2.4 Modèle de Données</span>
+[Schéma ou description des entités et relations]
+
+<span class="hljs-section">## 3. Fonctionnalités Implémentées</span>
+
+<span class="hljs-section">### 3.1 CRUD</span>
+[Liste des endpoints avec exemples]
+
+<span class="hljs-section">### 3.2 Validation</span>
+[Quelles validations, exemples]
+
+<span class="hljs-section">### 3.3 Gestion des Erreurs</span>
+[Comment géré selon votre framework, exemples de réponses JSON]
+
+<span class="hljs-section">### 3.4 Fonctionnalités Avancées</span>
+[Pagination, Swagger, etc.]
+
+<span class="hljs-section">## 4. Difficultés Rencontrées et Solutions</span>
+
+<span class="hljs-section">### Difficulté 1: [Titre]</span>
+<span class="hljs-strong">**Problème**</span> : [Description]
+<span class="hljs-strong">**Solution**</span> : [Comment résolu]
+
+<span class="hljs-section">### Difficulté 2: [Titre]</span>
+<span class="hljs-strong">**Problème**</span> : [Description]
+<span class="hljs-strong">**Solution**</span> : [Comment résolu]
+
+<span class="hljs-section">## 5. Points d&#x27;Amélioration</span>
+
+[Ce que vous feriez différemment ou ajouteriez avec plus de temps]
+
+<span class="hljs-section">## 6. Conclusion</span>
+
+[Ce que vous avez appris de plus important]
+</code></pre>
+<hr>
+<h2 id="critères-dévaluation-soutenance">Critères d'Évaluation Soutenance</h2>
+<table>
+<thead>
+<tr>
+<th>Critère</th>
+<th>Points</th>
+<th>Détails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Présentation orale</strong></td>
+<td>4</td>
+<td>Clarté, structure, respect du temps</td>
+</tr>
+<tr>
+<td><strong>Maîtrise technique</strong></td>
+<td>5</td>
+<td>Compréhension des concepts du framework utilisé, vocabulaire</td>
+</tr>
+<tr>
+<td><strong>Démonstration</strong></td>
+<td>5</td>
+<td>Application fonctionnelle, démo réussie</td>
+</tr>
+<tr>
+<td><strong>Architecture</strong></td>
+<td>3</td>
+<td>Couches, SOLID, qualité du code</td>
+</tr>
+<tr>
+<td><strong>Réponses aux questions</strong></td>
+<td>3</td>
+<td>Pertinence, honnêteté, réactivité</td>
+</tr>
+<tr>
+<td><strong>TOTAL</strong></td>
+<td><strong>20</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bonus</strong> (+1 point max) :</p>
+<ul>
+<li>Sécurité JWT implémentée</li>
+<li>Fonctionnalités REST avancées multiples</li>
+</ul>
+<hr>
+<h2 id="conseils-finaux">Conseils Finaux</h2>
+<h3 id="pour-le-code">Pour le Code</h3>
+<ol>
+<li>
+<p><strong>Privilégier la qualité à la quantité</strong></p>
+<ul>
+<li>Mieux vaut 3 fonctionnalités bien faites que 10 à moitié</li>
+</ul>
+</li>
+<li>
+<p><strong>Tester avant la soutenance</strong></p>
+<ul>
+<li>Relancer le serveur from scratch</li>
+<li>Vérifier que tout fonctionne</li>
+</ul>
+</li>
+<li>
+<p><strong>Code propre</strong></p>
+<ul>
+<li>Pas de code mort</li>
+<li>Nommage clair</li>
+<li>Commentaires sur parties complexes</li>
+</ul>
+</li>
+</ol>
+<h3 id="pour-la-soutenance">Pour la Soutenance</h3>
+<ol>
+<li>
+<p><strong>Répéter</strong></p>
+<ul>
+<li>Au moins 2 fois à voix haute</li>
+<li>Chronométrer</li>
+</ul>
+</li>
+<li>
+<p><strong>Anticiper les problèmes techniques</strong></p>
+<ul>
+<li>Screenshot de secours si démo plante</li>
+<li>Serveur lancé 10 min avant</li>
+</ul>
+</li>
+<li>
+<p><strong>Être soi-même</strong></p>
+<ul>
+<li>Pas besoin de jouer un rôle</li>
+<li>Montrer ce que vous avez appris</li>
+<li>Être honnête sur les difficultés</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="checklist-finale">Checklist Finale</h2>
+<p><strong>Jeudi soir</strong> :</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Code nettoyé et finalisé</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> <a href="http://README.html">README.md</a> à jour (framework mentionné)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Présentation créée (5-10 slides)</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Démo répétée et chronométrée</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Données de test chargées en base</li>
+</ul>
+<p><strong>Vendredi matin avant soutenance</strong> :</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Serveur lancé et vérifié</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Swagger UI accessible</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Thunder Client/Postman prêt</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Présentation ouverte</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Timer visible (téléphone/montre)</li>
+</ul>
+
+            
+            
+        </body>
+        </html>
