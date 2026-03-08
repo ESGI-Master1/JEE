@@ -1,0 +1,28 @@
+meta {
+  name: Create Product
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/api/v1/products
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "SSD 1To",
+    "sku": "SSD001",
+    "description": "Disque NVMe",
+    "price": 99.99,
+    "stock": 20,
+    "category": {
+      "id": {{categoryId}}
+    }
+  }
+}

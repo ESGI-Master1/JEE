@@ -1,0 +1,27 @@
+meta {
+  name: Update Product
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{baseUrl}}/api/products/1
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "Clavier mecanique v2",
+    "description": "Switches brown",
+    "price": 99.99,
+    "stock": 20,
+    "category": {
+      "id": 1
+    }
+  }
+}

@@ -1,0 +1,25 @@
+meta {
+  name: Error Duplicate SKU 409
+  type: http
+  seq: 10
+}
+
+post {
+  url: {{baseUrl}}/api/v1/products
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "Second SSD",
+    "sku": "SSD001",
+    "description": "Doit echouer si SKU deja existant",
+    "price": 89.99,
+    "stock": 3
+  }
+}

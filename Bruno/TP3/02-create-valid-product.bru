@@ -1,0 +1,26 @@
+meta {
+  name: 02 - Create Valid Product
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/api/products
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "Clavier MX",
+    "sku": "ABC123",
+    "description": "Mecanique",
+    "price": 89.99,
+    "stock": 5,
+    "category": { "id": 1 }
+  }
+}

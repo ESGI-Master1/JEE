@@ -1,0 +1,28 @@
+meta {
+  name: Update Product
+  type: http
+  seq: 5
+}
+
+put {
+  url: {{baseUrl}}/api/v1/products/{{productId}}
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "SSD 1To Pro",
+    "sku": "SSD001",
+    "description": "Disque NVMe Gen4",
+    "price": 119.99,
+    "stock": 25,
+    "category": {
+      "id": {{categoryId}}
+    }
+  }
+}

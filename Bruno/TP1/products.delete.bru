@@ -1,0 +1,15 @@
+meta {
+  name: products.delete
+  type: http
+  seq: 3
+}
+
+delete {
+  url: http://localhost:8081/api/products/{{ID}}
+  body: none
+  auth: none
+}
+
+vars:pre-request {
+  ID: 9a5e262d-de55-4278-8c35-9914c048cfaf
+}

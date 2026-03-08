@@ -1,0 +1,26 @@
+meta {
+  name: 04 - Custom Constraint SKU (capture)
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/api/products
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "Souris Pro",
+    "sku": "AB123",
+    "description": "Ergonomique",
+    "price": 49.90,
+    "stock": 10,
+    "category": { "id": 1 }
+  }
+}

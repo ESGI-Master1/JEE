@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "ESGI4 - JEE",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

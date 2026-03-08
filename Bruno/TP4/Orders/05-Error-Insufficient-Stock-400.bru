@@ -1,0 +1,25 @@
+meta {
+  name: Error Insufficient Stock 400
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/api/v1/orders
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "customerName": "Bob Test",
+    "customerEmail": "bob@example.com",
+    "productsAndQuantities": {
+      "{{productId}}": 99999
+    }
+  }
+}

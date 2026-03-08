@@ -1,0 +1,11 @@
+meta {
+  name: Adjust Product Stock
+  type: http
+  seq: 5
+}
+
+patch {
+  url: {{baseUrl}}/api/products/1/stock?quantity=5
+  body: none
+  auth: none
+}
